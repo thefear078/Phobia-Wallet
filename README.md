@@ -7,7 +7,8 @@
 ### Open-source, non-custodial privacy wallet with Tor built in
 
 **18 blockchains in one encrypted vault — Monero as a full wallet — on Windows, Linux and Android.**<br/>
-No account · no email · no KYC · no tracking · no fee on your transfers.
+No account · no email · no KYC · no tracking · no fee on your transfers.<br/>
+An [Altumptic](https://altumptic.com/products/phobia-wallet) project · [security design notes](https://altumptic.com/research/phobia-wallet-security-design) · [Product Security Baseline](https://altumptic.com/standards)
 
 [![CI](https://github.com/thefear078/Phobia-Wallet/actions/workflows/ci.yml/badge.svg)](https://github.com/thefear078/Phobia-Wallet/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/thefear078/Phobia-Wallet/actions/workflows/codeql.yml/badge.svg)](https://github.com/thefear078/Phobia-Wallet/actions/workflows/codeql.yml)
